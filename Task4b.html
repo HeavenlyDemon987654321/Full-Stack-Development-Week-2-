@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registation Form</title>
+</head>
+<body>
+
+  <h2>User Registation Form</h2>
+
+  <form>
+    <fieldset>
+      <legend>Personal Detials</legend>
+
+      <label for="uname">Name:</label>
+      <input type="text" id="uname" name="uname" required aria-required="true">
+      <br><br>
+
+      <label for="uemail">Email:</label>
+      <input type="email" id="uemail" name="uemail" required aria-required="true">
+      <br>
+
+      <label for="upass">Password:</label>
+      <input type="password" id="upass" name="upass" minlength="6" required aria-required="true">
+      <br><br>
+
+      <label for="cpass">Confirm Password:</label>
+      <input type="password" id="cpass" name="cpass" minlength="6" required aria-required="true">
+      <br>
+
+      <label for="udob">Date of Birth:</label>
+      <input type="date" id="udob" name="udob" required aria-required="true">
+      <br><br>
+
+      Gender:
+      <input type="radio" id="male" name="gender" value="male" required aria-required="true">
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+      <br><br>
+
+      Skils:
+      <input type="checkbox" id="html" name="skills" value="html">
+      <label for="html">HTML</label>
+      <input type="checkbox" id="css" name="skills" value="css">
+      <label for="css">CSS</label>
+      <input type="checkbox" id="js" name="skills" value="js">
+      <label for="js">Javscript</label>
+      <br><br>
+
+      <label for="cntry">Country:</label>
+      <select id="cntry" name="cntry" required aria-required="true">
+        <option value="">Select</option>
+        <option value="india">India</option>
+        <option value="usa">USA</option>
+        <option value="uk">UK</option>
+      </select>
+      <br><br>
+
+      <label for="pphoto">Profile Photo:</label>
+      <input type="file" id="pphoto" name="pphoto">
+    </fieldset>
+
+    <br>
+    <button type="submit">Submt</button>
+    <button type="reset">Reset</button>
+  </form>
+
+</body>
+</html>
