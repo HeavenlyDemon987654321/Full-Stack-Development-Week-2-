@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class Timetable</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 20px;
+      font-family: "Times New Roman", Times, serif;
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .timetable-wrapper {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      min-width: 1150px;
+      border-collapse: collapse;
+      table-layout: fixed;
+      font-size: 13px;
+      line-height: 1.25;
+    }
+
+    th,
+    td {
+      border: 1px solid #000000;
+      padding: 6px 4px;
+      text-align: center;
+      vertical-align: middle;
+      word-wrap: break-word;
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    th {
+      font-weight: bold;
+    }
+
+    td {
+      font-weight: bold;
+    }
+
+    .day-col {
+      width: 78px;
+      text-align: left;
+      padding-left: 8px;
+    }
+
+    .break-col {
+      width: 68px;
+    }
+
+    .break-vertical {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      white-space: nowrap;
+      font-size: 14px;
+      letter-spacing: 1px;
+      padding: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="timetable-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th rowspan="2" class="day-col" style="text-align: center; padding-left: 4px;">Time/ Day</th>
+          <th>Slot 1</th>
+          <th>Slot 2</th>
+          <th rowspan="2" class="break-col">10.35am-<br>10.45am</th>
+          <th>Slot 3</th>
+          <th>Slot 4</th>
+          <th rowspan="2" class="break-col">12.25am-<br>01.20pm</th>
+          <th>Slot 5</th>
+          <th>Slot 6</th>
+          <th rowspan="2" class="break-col">3.00pm-<br>3.10pm</th>
+          <th>Slot 7</th>
+          <th>Slot 8</th>
+        </tr>
+        <tr>
+          <th>08.55-09.45am</th>
+          <th>09.45-10.35am</th>
+          <th>10.45-11.35am</th>
+          <th>11.35-12.25pm</th>
+          <th>01.20-02.10pm</th>
+          <th>02.10-03.00pm</th>
+          <th>03.10-04.00pm</th>
+          <th>04.00-04.50pm</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- MONDAY -->
+        <tr>
+          <td class="day-col">Monday</td>
+          <td>22AIE312 - Big<br>Data Analytics</td>
+          <td>22AIE314 -<br>Computer Security<br>Lab Lab 3</td>
+          <td rowspan="5" class="break-col"><div class="break-vertical">Short Break</div></td>
+          <td colspan="2">22AIE314 - Computer Security Lab<br>Lab 3</td>
+          <td rowspan="5" class="break-col"><div class="break-vertical">Lunch Break</div></td>
+          <td>Counselling</td>
+          <td>22AIE311 -<br>Software<br>Engineering</td>
+          <td rowspan="5" class="break-col"><div class="break-vertical">Short Break</div></td>
+          <td>22AIE313 -<br>Computer Vision &amp;<br>Image Processing</td>
+          <td>Library</td>
+        </tr>
+
+        <!-- TUESDAY -->
+        <tr>
+          <td class="day-col">Tuesday</td>
+          <td>22AIE457 - Full<br>Stack<br>Development</td>
+          <td>22AIE312 - Big<br>Data Analytics Lab<br>Lab4</td>
+          <td colspan="2">22AIE312 - Big Data Analytics Lab Lab<br>4</td>
+          <td>22AIE314 -<br>Computer Security</td>
+          <td>22AIE311 -<br>Software<br>Engineering Lab<br>(Project-Based)<br>(BYOD)</td>
+          <td colspan="2">22AIE311 - Software Engineering Lab<br>(Project-Based) (BYOD)</td>
+        </tr>
+
+        <!-- WEDNESDAY -->
+        <tr>
+          <td class="day-col">Wednesday</td>
+          <td>22AIE315 -<br>Natural Language<br>Processing</td>
+          <td>22AIE457 - Full<br>Stack<br>Development(PE2)<br>Lab Lab 3</td>
+          <td colspan="2">22AIE457 - Full Stack<br>Development(PE2) Lab Lab 3</td>
+          <td>22AIE313 -<br>Computer Vision &amp;<br>Image Processing</td>
+          <td>23LSE311-Life<br>Skills for Engineers<br>IV_Lab</td>
+          <td colspan="2">Sports</td>
+        </tr>
+
+        <!-- THURSDAY -->
+        <tr>
+          <td class="day-col">Thursday</td>
+          <td colspan="2">22AIE313 - Computer Vision &amp; Image<br>Processing Lab Lab 4</td>
+          <td>22AIE313 -<br>Computer Vision &amp;<br>Image Processing<br>Lab 4</td>
+          <td>22AIE314 -<br>Computer Security</td>
+          <td>22AIE315 -<br>Natural Language<br>Processing</td>
+          <td>22AIE311 -<br>Software<br>Engineering</td>
+          <td>23LSE311-Life<br>Skills for Engineers<br>IV_Lab</td>
+          <td>Library</td>
+        </tr>
+
+        <!-- FRIDAY -->
+        <tr>
+          <td class="day-col">Friday</td>
+          <td>22AIE457 - Full<br>Stack<br>Development</td>
+          <td>23LSE311-Life<br>Skills for Engineers<br>IV</td>
+          <td>22AIE312 - Big<br>Data Analytics</td>
+          <td>Counselling</td>
+          <td>22AIE313 -<br>Computer Vision &amp;<br>Image Processing<br>(T)</td>
+          <td>22AIE315 -<br>Natural Language<br>Processing Lab<br>Lab 4</td>
+          <td colspan="2">22AIE315 - Natural Language<br>Processing Lab Lab 4</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
